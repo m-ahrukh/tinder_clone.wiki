@@ -1,5 +1,21 @@
-# High Level Description
+## # High Level Description
+Application will support following high level features
+* User can sign up with 
+  * email/password, 
+  * facebook, 
+  * Gmail, 
+  * phone number.
+* User can create/update profile information
+* User can upload his profile or other pictures
+* User add/update interests.
+* Can add/update preferences for partner.
+* Matching with partners on the bases of interest and distance.
+* Type of relationship (like long term or short term).
+* Application will display a list of users on the basis of matching criteria.
+* User can like and dislike other users.
+* User can chat those users which he likes.
+* Send email/notification to user if someone like his profile.
 
-# Modules
+## # Modules
 
-# Components
+## # Components
