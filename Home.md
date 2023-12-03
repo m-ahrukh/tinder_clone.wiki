@@ -16,7 +16,9 @@ Application will support following high level features
 * User can like and dislike other users.
 * User can chat those users which he likes.
 * Send email/notification to user if someone like his profile.
+* Application will support subscriptions(free/basic/immature/pro)
+* Integration of payment or In app purchase.
 
-## # Modules
+## Modules
 
-## # Components
+## Components
